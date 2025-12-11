@@ -4,8 +4,8 @@
   "module": "index.ts",
   "type": "module",
   "scripts": {
-    "start": "npx tsx index.ts",
-    "dev": "npx tsx watch index.ts"
+    "start": "node init && npx tsx index.ts",
+    "dev": "node init && npx tsx watch index.ts"
   },
   "dependencies": {
     "@prisma/client": "5.22.0",
